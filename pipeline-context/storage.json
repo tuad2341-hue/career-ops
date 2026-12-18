@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-18T15:45:11.180024",
+  "description": "Pipeline cache, context and execution state",
+  "folder": "pipeline-context",
+  "manifest": {
+    "offers.jsonl": "Offers of the searches followed on the offer hub (one per line)",
+    "report.md": "Pipeline markdown report",
+    "routine.json": "Automate routine workflow definitions",
+    "settings.json": "Dashboard and pipeline configuration",
+    "state.json": "Pipeline state, triage rankings, stack/queue and user selections",
+    "triage.json": "Triage evaluation summary"
+  },
+  "version": 1
+}
