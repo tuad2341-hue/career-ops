@@ -1,5 +1,387 @@
 {
   "offers": {
+    "jobteaser:0192397e-d1b7-4198-8e44-76508f57de43": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 10+ years managing major construction sites",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 10+ years managing major construction sites; nuclear site coordination is unrelated to CS/RSD student profile.",
+        "role": "Ingénieur, Chef de la Cellule de Coordination",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0226cca1-3763-4482-a0c5-659dd3b4ef56": {
+      "triage": {
+        "company": "STMicroelectronics",
+        "dimensions": {
+          "archetype": 4.0,
+          "comp": 3.5,
+          "cv_match": 3.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Relevant 3-month CS internship (metadata mislabeled CDI), on-site Grenoble relocation; lacks required TCL/PHP, comp unstated (rescaled).",
+        "role": "Développeur outils d'analyse de résultats de test",
+        "score": 3.0,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Missing required TCL and PHP"
+        ],
+        "verdict": "MARGINAL"
+      }
+    },
+    "jobteaser:02605376-4b54-4524-8daa-19eaa9ef592c": {
+      "triage": {
+        "company": "GE Vernova",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 1.9,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 5+ years executive assistant experience in unrelated domain",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 5+ years executive assistant experience; unrelated to CS/RSD profile and offers no relocation assistance.",
+        "role": "Executive Assistant",
+        "score": 1.4,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "No relocation assistance"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:03ed16b3-b389-4c65-ab84-57a23907f768": {
+      "triage": {
+        "company": "Banque de France",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 2.3,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "CDI functional PM leading 3 people exceeds M1 student level; partial data/SQL overlap but no PM/team-lead experience; comp unstated.",
+        "role": "Chef de projet fonctionnel Gisement de données GDSER",
+        "score": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Seniority gap (team lead of 3)"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:062530dd-b897-4f9c-ae3f-e4e4583e0e4f": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 10+ years complex industrial/nuclear decommissioning PM",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 10+ years complex industrial/nuclear decommissioning program management; unrelated to CS/RSD student profile.",
+        "role": "Responsable Secteur Programme",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:067c9766-c1a5-4878-b0ad-5494c093ef18": {
+      "triage": {
+        "company": "Viveris",
+        "dimensions": {
+          "archetype": 4.0,
+          "comp": 3.3,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 5 yrs post-study experience and Secret/Très Secret clearance",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 5 yrs post-study experience and French secret/très secret clearance; strong RSD/security domain fit otherwise, comp unstated.",
+        "role": "Administrateur système et cybersécurité",
+        "score": 2.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Secret/Très Secret clearance required",
+          "Missing Ansible/SIEM/LDAP/Kerberos"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:06d2d644-e271-453f-8b5e-a58c1f631ae4": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 5+ years industrial engineering design coordination",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 5+ years industrial engineering design coordination (process/mech/civil/elec); unrelated to CS/RSD student profile.",
+        "role": "Coordination des études d'ingénierie - Architecte études",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:06f5a2bd-c3ef-44ce-a443-50f304c13947": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 4.0
+        },
+        "hard_dq": "Internal-only posting restricted to Orano Group employees",
+        "priority_override": false,
+        "reason": "Hard DQ: explicitly restricted to current Orano Group employees; also requires nuclear MOX fuel-cycle expertise unrelated to CS/RSD.",
+        "role": "Responsable Technique Cycle du Combustible Rapide",
+        "score": 2.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Internal candidates only"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0720c035-9bd2-46d4-9f46-ff7d22941e61": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 10+ years industrial project planning experience",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 10+ years industrial project planning with Primavera/MS Project; unrelated to CS/RSD student profile.",
+        "role": "Planificateur expérimenté",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:075679e4-b981-42dc-81a1-8b92c826bbbb": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 5+ years industrial/infrastructure risk management",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 5+ years industrial/infrastructure risk management and managing 4–5 staff; unrelated to CS/RSD student profile.",
+        "role": "Risk Manager",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:077bc219-f733-488f-a061-57633add32ce": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 2.0,
+          "location": 4.0
+        },
+        "hard_dq": "Requires 10+ years executive assistant experience in unrelated domain",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 10+ years executive assistant experience with SAP/NetSuite and vendor contracts; clinic admin overlap insufficient.",
+        "role": "Assistant Exécutif du Département Clinique",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:08171b1b-1830-4c52-8018-d59d23ec73b0": {
+      "triage": {
+        "company": "Andros",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 4.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Unrelated packaging procurement admin role; part-time 70% CDD, on-site rural Lot location, no relevant purchasing or industrial packaging experience.",
+        "role": "Chargé de projets achats emballages",
+        "score": 1.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Part-time (70%) fixed-term CDD"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:082e8f45-8b34-4236-9c02-f9ea5c153671": {
+      "triage": {
+        "company": "Groupe URGO",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 1.8,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": "Requires confirmed SAP ECC6/S4HANA expertise and team management",
+        "priority_override": false,
+        "reason": "Hard DQ: requires confirmed SAP ECC6/S4HANA (SD/MM/WM/EDI) experience and managing 4–5 consultants; on-site Chenôve, comp unstated.",
+        "role": "Responsable pôle fonctionnel O2C",
+        "score": 1.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Missing SAP ECC6/S4HANA/EDI"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0843b1fb-3ad8-4017-8eae-9685e73f8cbd": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires electrical engineering degree and 5–10+ yrs experience",
+        "priority_override": false,
+        "reason": "Hard DQ: requires electrical engineering degree and 5–10+ years industrial electrical design; unrelated to CS/RSD student profile.",
+        "role": "Responsable Ingénieur d'études électricité",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0a772b01-ae7c-4d7f-8881-ffe392827591": {
+      "triage": {
+        "company": "Sopra Steria",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 2.5,
+          "cv_match": 1.0,
+          "location": 4.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Requires mastery of SAP ABAP/ABAP OO and SAPUI5 (absent from CV); experienced technical lead duties exceed M1 student level; comp unstated.",
+        "role": "Consultant Technique - SAP Excellence Center",
+        "score": 2.0,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Missing required SAP ABAP/SAPUI5"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0b395784-8636-4627-86ce-d9c8a51027bc": {
+      "triage": {
+        "company": "BearingPoint",
+        "dimensions": {
+          "archetype": 4.0,
+          "comp": 4.0,
+          "cv_match": 4.0,
+          "location": 4.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Junior Bac+5 CS/IS/IT consulting (0–2 yrs), hybrid Paris; matches programming, SQL, security, FR/EN; CRM tools optional, comp unstated.",
+        "role": "Consultant junior CRM Microsoft Dynamics, ServiceNow & BSI",
+        "score": 3.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Bac+5 target vs current M1"
+        ],
+        "verdict": "PASS"
+      }
+    },
+    "jobteaser:0b46fa09-37a3-4024-bade-56ff0ea858b3": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": "Requires 10+ years managing €10–20M industrial/mechanical projects",
+        "priority_override": false,
+        "reason": "Hard DQ: requires 10+ years managing €10–20M industrial/mechanical projects; unrelated to CS/RSD student profile.",
+        "role": "Chef de projet confirmé",
+        "score": 2.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0b7fab9a-1561-439a-b157-11d7849ca3a6": {
+      "triage": {
+        "company": "STMicroelectronics",
+        "dimensions": {
+          "archetype": 5.0,
+          "comp": 4.1,
+          "cv_match": 4.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Direct Python 3/Excel/data internship match (metadata mislabeled CDI), on-site Grenoble; minor gaps in CSS/git/JMP, comp unstated (rescaled).",
+        "role": "Développeur Python / Application d'analyse de données et génération de rapport",
+        "score": 4.1,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "PASS"
+      }
+    },
+    "jobteaser:0d388eda-314a-46ce-9500-451d6c851794": {
+      "triage": {
+        "company": "Banque de France",
+        "dimensions": {
+          "archetype": 4.0,
+          "comp": 3.8,
+          "cv_match": 3.0,
+          "location": 4.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Strong IS/database/SQL fit, hybrid Paris; 6 vs 9-month CDD mismatch, lacks prior database-structuring experience and SAS, comp unstated.",
+        "role": "Chargé de mission données et outils métiers",
+        "score": 3.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Short CDD (6 vs 9 mo conflict)"
+        ],
+        "verdict": "MARGINAL"
+      }
+    },
     "jobteaser:189fb6f2-46cb-4843-b802-a579a88f74cf": {
       "pipeline": {
         "cost_usd": null,
@@ -35,6 +417,25 @@
           "num": "1",
           "status": "Evaluated"
         }
+      },
+      "triage": {
+        "company": "BMW Group",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 2.7,
+          "cv_match": 2.0,
+          "location": 4.0
+        },
+        "hard_dq": "Mandatory fluent German required (not listed on CV)",
+        "priority_override": false,
+        "reason": "Hard DQ: very good German required (absent on CV); logistics internship unrelated to IT networks, also requires Class B license and relocation.",
+        "role": "Praktikant Transportlogistik, Transport- und Netzwerkplanung Europa",
+        "score": 2.2,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "Missing Class B driver's license"
+        ],
+        "verdict": "FAIL"
       }
     },
     "jobteaser:4695250f-e3f9-433f-bc19-db8f96e11c58": {
@@ -74,5 +475,11 @@
       }
     }
   },
-  "queue": []
+  "queue": [],
+  "weights": {
+    "archetype": 0.35,
+    "comp": 0.25,
+    "cv_match": 0.15,
+    "location": 0.25
+  }
 }
