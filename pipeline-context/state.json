@@ -382,6 +382,404 @@
         "verdict": "MARGINAL"
       }
     },
+    "jobteaser:0d581a38-d0b0-43ac-a1f6-a4d4083fa59d": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Nuclear BIM role requiring 5-10 yrs industrial experience, AVEVA/Revit, PLM; mismatch with M1 CS/networks profile and requires France relocation.",
+        "role": "Coordinateur BIM",
+        "score": 2.0,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5-10 yrs BIM experience required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0d92792d-aa0a-4cc8-ae13-3d7c3a571199": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Nuclear measurement engineering requiring 5+ yrs, physics degree, team management, security clearance; domain mismatch despite listed salary.",
+        "role": "Ingénieur Projets/Chef de Projets Mesures Nucléaires",
+        "score": 1.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs nuclear experience required",
+          "security clearance required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0eb2a192-3d4d-4d5b-8dd0-e6663ed7fc8d": {
+      "triage": {
+        "company": "Banque de France",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 3.0,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; T2S/Swift financial IT BA requiring Master 2 and ISTQB cert. Python/SQL/PowerBI match as pluses only; Paris relocation.",
+        "role": "Business Analyst Tests fonctionnels T2S",
+        "score": 2.0,
+        "score_claude": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "required cert missing: ISTQB"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0f49de54-a90a-4a5b-b50f-b54268e11944": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Industrial nuclear project control requiring Bac+5 and 5+ yrs experience; remote La Hague site and complete domain mismatch.",
+        "role": "Ingénieur Projets",
+        "score": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs project control required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:0faf7548-843e-48c5-b94a-6816d42cbccf": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Electrical engineering project lead for nuclear plant power grids and fuel farms; zero electrical/industrial overlap, remote Cherbourg site.",
+        "role": "Pilote de projet usine électrique",
+        "score": 2.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:10267f5b-37df-4383-92c6-698d38bff094": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Industrial contract/PM role in Pierrelatte with regular UK travel; strong English helps, but zero nuclear/industrial project background.",
+        "role": "Chef de Projet Assistance technique",
+        "score": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "regular international travel required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:109b3247-dea1-4eaa-8f34-1be660a12601": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Director-level nuclear megaproject controls lead requiring 10+ yrs EPC experience; extreme seniority and domain gap in Cherbourg.",
+        "role": "Responsable de Pôle Contrôle Projet et Performance",
+        "score": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "10+ yrs EPC experience required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:10dea3b1-21e0-4a89-8f36-d1ca5f74d01b": {
+      "triage": {
+        "company": "Groupe Covéa (MAAF, MMA, GMF)",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 3.0,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; CDD Lead Data Architect role requiring cloud/data-lake/governance expertise. SQL/Python/PowerBI overlap, but far too senior for M1 student.",
+        "role": "Lead Transformation Data",
+        "score": 2.0,
+        "score_claude": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "fixed-term contract (CDD)"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:1143d5ee-6582-469d-8725-5f73110b5e4f": {
+      "triage": {
+        "company": "Crédit Agricole Assurances",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 4.0,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Non-IT insurance back-office pension role in Lyon; admin/confidentiality experience transfers, but unrelated to CS/RSD degree and low pay.",
+        "role": "Gestionnaire Back Office Retraite",
+        "score": 2.4,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:120b9d7a-0e10-409b-a69c-2d55e49c77bf": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Nuclear MOX fuel laboratory project engineering requiring 5+ yrs complex industrial projects and lab operations; complete domain mismatch.",
+        "role": "Ingénieur projet MOA laboratoire combustible MOX",
+        "score": 2.0,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs industrial experience required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:13002d8e-ddfd-429f-8148-968d06aa5177": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Nuclear site engineering/MOA role requiring electrical, mechanical, or process engineering background and site operations; complete domain mismatch.",
+        "role": "Pilote de projet Maitrise d'ouvrage",
+        "score": 2.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:1301adbc-4939-4794-b47d-c8ff38a55097": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 3.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; industrial cost-estimation role requiring 5+ yrs design engineering. Only Excel overlaps; remote Bagnols-sur-Cèze/Pierrelatte site.",
+        "role": "Ingénieur estimation coûts & prix projets industriels",
+        "score": 1.3,
+        "score_claude": 0.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs design engineering required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:1308e168-8e1f-4d68-9e00-93ed747028e0": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 3.0,
+          "comp": 5.0,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "CS/IS degree and EN/FR match Digital Factory PM, but 3-5 yrs custom web PM, Agile/Scrum, Jira, and UX/UI gaps remain.",
+        "role": "Chef de projet SI et Digital",
+        "score": 2.9,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "3-5 yrs digital PM experience required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:1390fb79-6d2e-4d13-8661-495c3d25443f": {
+      "triage": {
+        "company": "Sopra Steria",
+        "dimensions": {
+          "archetype": 4.0,
+          "comp": 3.0,
+          "cv_match": 3.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; strong M1 RSD fit (Linux, Python, networks internship, academy training), but requires 3+ yrs infra experience and Lyon relocation.",
+        "role": "Ingénieur Infrastructure",
+        "score": 2.9,
+        "score_claude": 3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "3+ yrs infra experience required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:144663e4-8ed7-4fe4-a187-77e5cda33d00": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Hydraulics/water treatment PM requiring 5+ yrs, site supervision, permis B, and nationwide France travel; complete domain mismatch.",
+        "role": "Chef de projet Résilience des Installations Hydrauliques",
+        "score": 1.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs hydraulics PM required",
+          "regular nationwide travel and permis B"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:155b0a09-b343-42ae-a01e-e8c96e3daf87": {
+      "triage": {
+        "company": "mc2i",
+        "dimensions": {
+          "archetype": 3.0,
+          "comp": 5.0,
+          "cv_match": 3.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Junior-friendly digital transformation consulting in Paris hybrid; CS/IS, EN/FR, AI/Data literacy, and liaison background fit. Relocation/CDI timing needs check.",
+        "role": "Consultant en Transformation digitale et Innovation",
+        "score": 3.5,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "PASS"
+      }
+    },
+    "jobteaser:158feb03-5eaa-4978-ae91-7c8b67841b0f": {
+      "triage": {
+        "company": "Banque de France",
+        "dimensions": {
+          "archetype": 2.0,
+          "comp": 3.0,
+          "cv_match": 2.0,
+          "location": 3.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; senior CDD BA/PO role requiring 5+ yrs, Agile/Scrum, and PEGA/BPM; conflicting duration (6 months vs Feb 2028).",
+        "role": "Business Analyst Senior",
+        "score": 1.5,
+        "score_claude": 1.3,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5+ yrs BA/PO experience required",
+          "fixed-term contract (CDD)"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:16b9f449-2d05-4609-824c-54e8f7798ec5": {
+      "triage": {
+        "company": "STMicroelectronics",
+        "dimensions": {
+          "archetype": 5.0,
+          "comp": 3.0,
+          "cv_match": 4.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; strong M1/M2 CS fit (Python, C, AI/CNN, network security, English); on-site Rennes, tagged CDI despite STAGE body.",
+        "role": "Combiner IA et Fuzzing",
+        "score": 3.6,
+        "score_claude": 3.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [],
+        "verdict": "PASS"
+      }
+    },
+    "jobteaser:1717eadd-ff41-427f-a092-501647ab93ee": {
+      "triage": {
+        "company": "ORANO",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 5.0,
+          "cv_match": 1.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Confirmed industrial project manager requiring Bac+5 and 5 yrs complex engineering/PM experience; domain and seniority mismatch in Cherbourg.",
+        "role": "Chef de Projet Confirmé",
+        "score": 1.8,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "5 yrs engineering PM required"
+        ],
+        "verdict": "FAIL"
+      }
+    },
     "jobteaser:189fb6f2-46cb-4843-b802-a579a88f74cf": {
       "pipeline": {
         "cost_usd": null,
@@ -434,6 +832,28 @@
         "scored": "2026-12-18",
         "soft_red_flags": [
           "Missing Class B driver's license"
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "jobteaser:1a9d5a81-46e7-4af1-902c-eaed33cc5e00": {
+      "triage": {
+        "company": "Banque de France",
+        "dimensions": {
+          "archetype": 1.0,
+          "comp": 3.0,
+          "cv_match": 3.0,
+          "location": 2.0
+        },
+        "hard_dq": null,
+        "priority_override": false,
+        "reason": "Comp unstated; 6-month on-site Paris admin CDD; clinic admin transfers, but non-CS role missing SAP/NEO/SACHA/Workday and requires relocation.",
+        "role": "Assistant administratif",
+        "score": 1.6,
+        "score_claude": 1.2,
+        "scored": "2026-12-18",
+        "soft_red_flags": [
+          "fixed-term contract (CDD)"
         ],
         "verdict": "FAIL"
       }
