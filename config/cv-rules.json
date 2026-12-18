@@ -3060,7 +3060,10 @@
   ],
   "reviewed": "2026-11-07: every rule kept after review",
   "choices": {
-    "purposes": [],
+    "purposes": [
+      "stage",
+      "cdi"
+    ],
     "off": [],
     "companies": []
   },
