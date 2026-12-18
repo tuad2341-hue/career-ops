@@ -1,1 +1,19 @@
-{}
+{
+  "batch_size": 20,
+  "effort": "",
+  "effort_agy": "",
+  "effort_claude": "",
+  "effort_codex": "",
+  "effort_grok": "",
+  "engine": "agy",
+  "min_score": 4.0,
+  "model": "",
+  "model_agy": "",
+  "model_claude": "",
+  "model_codex": "",
+  "model_grok": "",
+  "permission_mode": "bypassPermissions",
+  "ranking_confidence": "medium",
+  "timeout": 45,
+  "weekly_goal": 5
+}

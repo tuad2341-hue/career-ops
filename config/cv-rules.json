@@ -1,0 +1,3068 @@
+{
+  "version": 1,
+  "updated": "2026-11-07",
+  "language": "Rule text in English; sources in French where they are French.",
+  "purposes": [
+    {
+      "id": "stage",
+      "label": "Stage"
+    },
+    {
+      "id": "alternance",
+      "label": "Alternance"
+    },
+    {
+      "id": "cdi",
+      "label": "CDI / CDD"
+    },
+    {
+      "id": "recherche",
+      "label": "Recherche (thèse, doctorat, post-doc)"
+    },
+    {
+      "id": "international",
+      "label": "VIE / international"
+    },
+    {
+      "id": "other",
+      "label": "Other"
+    }
+  ],
+  "strengths": {
+    "must": "ATS or what French recruiters expect",
+    "advice": "Good practice"
+  },
+  "via": {
+    "page": "Read on the page itself",
+    "search": "Read through a search summary: the site blocks direct reading"
+  },
+  "sources": [
+    {
+      "id": "abg-afterdoc",
+      "publisher": "ABG (Association Bernard Gregory)",
+      "title": "Retour sur l'After Doc' SHS #2",
+      "url": "https://www.abg.asso.fr/fr/page/imprimerArticle/id_article/2018",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "abg-dc",
+      "publisher": "ABG, Docteurs&Co n°15",
+      "title": "Docteurs&Co (CV et publications)",
+      "url": "https://www.abg.asso.fr/js/kcfinder/upload/files/docteurs-and-co/dc24.pdf",
+      "date": "2007-09",
+      "via": "search"
+    },
+    {
+      "id": "acc-ai",
+      "publisher": "Accenture France",
+      "title": "Utilisation de l'IA dans votre recherche d'emploi",
+      "url": "https://www.accenture.com/fr-fr/careers/explore-careers/area-of-interest/ai-usage-job-search",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "acc-tips",
+      "publisher": "Accenture (Canada, français)",
+      "title": "Conseils de pro pour votre parcours de candidature",
+      "url": "https://www.accenture.com/ca-fr/careers/explore-careers/area-of-interest/pro-tips",
+      "date": "2025",
+      "via": "page"
+    },
+    {
+      "id": "airbus-faq",
+      "publisher": "Airbus",
+      "title": "Careers FAQs (Before you apply)",
+      "url": "https://www.airbus.com/en/careers/faqs",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "apec-ats",
+      "publisher": "Apec",
+      "title": "Comment faire un CV efficace pour les ATS ?",
+      "url": "https://www.apec.fr/candidat/optimiser-votre-candidature/candidature/fiches-avis/optimisez-votre-cv-pour-passer-le-filtre-des-ats-.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "apec-az",
+      "publisher": "Apec (blog des consultants)",
+      "title": "Le CV de A à Z (4/5)",
+      "url": "https://blog-experts.cadres.apec.fr/2017/10/19/le-cv-de-a-a-z-45/",
+      "date": "2017-10-19",
+      "via": "search"
+    },
+    {
+      "id": "apec-doc",
+      "publisher": "Apec",
+      "title": "Docteurs & entreprises : comment mieux connecter compétences et carrières ?",
+      "url": "https://www.apec.fr/candidat/etre-accompagne-dans-votre-recherche-demploi/cibler-les-opportunites/fiche-conseils/docteurs-entreprises-comment-mieux-connecter-competences-et-carrieres-.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "apec-exp",
+      "publisher": "Apec",
+      "title": "CV : comment parler de vos expériences professionnelles",
+      "url": "https://www.apec.fr/candidat/optimiser-votre-candidature/candidature/fiches-conseils/comment-decrire-ses-experiences-professionnelles-dans-son-cv.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "axa-faq",
+      "publisher": "AXA",
+      "title": "Careers FAQ",
+      "url": "https://careers.axa.com/faq",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "bain-blog",
+      "publisher": "Bain & Company (Alice Scully, University Hiring)",
+      "title": "How to stand out in Bain's consulting recruiting process",
+      "url": "https://www.bain.com/careers/life-at-bain/careers-blog/how-to-stand-out-in-bains-consulting-recruiting-process/",
+      "date": "2026-03-11",
+      "via": "page"
+    },
+    {
+      "id": "bain-london",
+      "publisher": "Bain & Company",
+      "title": "Bain London - Associate Consultant",
+      "url": "https://www.bain.com/careers/recruiting/london-recruiting/",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "bcg-adv",
+      "publisher": "BCG",
+      "title": "Advanced Degree Candidates",
+      "url": "https://careers.bcg.com/global/en/students/advanced-degree",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "bcg-ch",
+      "publisher": "BCG",
+      "title": "Application and interviews at BCG Switzerland",
+      "url": "https://careers.bcg.com/global/en/locations/switzerland/application-interviews",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "bcg-faq",
+      "publisher": "BCG",
+      "title": "Candidate FAQs",
+      "url": "https://recruiting.bcg.com/Talent_CandidateHelp/Candidate_FAQ.aspx",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "bf-blog",
+      "publisher": "Business France (blog VIE)",
+      "title": "Partir travailler à l'étranger en V.I.E : conseils gagnants",
+      "url": "https://vie.businessfrance.fr/partir-travailler-a-l-etranger-en-vie-conseils-gagnants/",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "bf-vie",
+      "publisher": "Business France",
+      "title": "Checklist before registration (V.I.E)",
+      "url": "https://mon-vie-via.businessfrance.fr/en/information-on-the-vie-french-international-internship-program",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "bnp-fr",
+      "publisher": "BNP Paribas",
+      "title": "Emploi & Carrière : préparer mon recrutement",
+      "url": "https://group.bnpparibas/emploi-carriere/preparer-mon-recrutement",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "bnp-uk",
+      "publisher": "BNP Paribas UK",
+      "title": "Application advice",
+      "url": "https://careers.bnpparibas.co.uk/application-advice/",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "capg-process",
+      "publisher": "Capgemini France",
+      "title": "Processus de recrutement",
+      "url": "https://www.capgemini.com/fr-fr/carrieres/rejoignez-nous/processus-de-recrutement/",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "cnrs-cand",
+      "publisher": "CNRS (page d'un chercheur)",
+      "title": "Comment candidater ?",
+      "url": "https://aubert.perso.math.cnrs.fr/notes/candidatures.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "danone-advice",
+      "publisher": "Danone",
+      "title": "Advice (3 tips for an effective resume)",
+      "url": "https://careers.danone.com/fr/en/Advice.html",
+      "date": "2025",
+      "via": "page"
+    },
+    {
+      "id": "ddd-age",
+      "publisher": "Défenseur des droits",
+      "title": "Décision n° 2023-051 (date de naissance demandée au recrutement)",
+      "url": "https://juridique.defenseurdesdroits.fr/doc_num.php?explnum_id=21966",
+      "date": "2023-03-17",
+      "via": "search"
+    },
+    {
+      "id": "ddd-guide",
+      "publisher": "Défenseur des droits",
+      "title": "Guide « Recruter avec des outils numériques sans discriminer » / recrutement sans discrimination",
+      "url": "https://www.defenseurdesdroits.fr/sites/default/files/2023-03/DDD_guide_recrutement-sans-discrimination_20190703.pdf",
+      "date": "2019-07-03",
+      "via": "search"
+    },
+    {
+      "id": "ddd-photo",
+      "publisher": "Défenseur des droits",
+      "title": "Décision n° 2018-016 (ne pas exiger de photo)",
+      "url": "https://juridique.defenseurdesdroits.fr/doc_num.php?explnum_id=17302",
+      "date": "2018-02-09",
+      "via": "search"
+    },
+    {
+      "id": "decathlon-ft",
+      "publisher": "France Travail (interview: Kamel Medjabra, Decathlon France)",
+      "title": "Decathlon : « C'est la personnalité qui nous intéresse avant tout »",
+      "url": "https://www.francetravail.fr/actualites/le-dossier/le-sport/decathlon-itw.html",
+      "date": "2022",
+      "via": "page"
+    },
+    {
+      "id": "deloitte-join",
+      "publisher": "Deloitte France",
+      "title": "Rejoindre Deloitte",
+      "url": "https://www.deloitte.com/fr/fr/careers/join-deloitte.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "deloitte-jt",
+      "publisher": "Deloitte (page JobTeaser)",
+      "title": "Deloitte sur JobTeaser",
+      "url": "https://www.jobteaser.com/en/companies/deloitte",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "edf-cv",
+      "publisher": "EDF",
+      "title": "Nos 5 conseils en or pour bien rédiger un bon CV",
+      "url": "https://www.edf.fr/edf-recrute/rejoignez-nous/conseils-edf-recrute/conseils-edf-recrute/comment-bien-rediger-son-cv",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ey-hire",
+      "publisher": "EY France",
+      "title": "Notre processus de recrutement",
+      "url": "https://www.ey.com/fr_fr/careers/how-we-hire",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ey-parthenon",
+      "publisher": "EY France",
+      "title": "Rejoindre notre équipe dédiée au Conseil en Stratégie (EY-Parthenon)",
+      "url": "https://www.ey.com/fr_fr/careers/parthenon/ey-parthenon-recrute",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ft-2pages",
+      "publisher": "France Travail",
+      "title": "CV sur 2 pages : une bonne idée ?",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv-sur-2-pages--une-bonne-idee.html",
+      "date": "",
+      "via": "page"
+    },
+    {
+      "id": "ft-anglais",
+      "publisher": "France Travail",
+      "title": "Le CV en anglais, étape par étape",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/le-cv-en-anglais-etape-par-etape.html",
+      "date": "",
+      "via": "page"
+    },
+    {
+      "id": "ft-competences",
+      "publisher": "France Travail",
+      "title": "CV : des exemples pour présenter votre rubrique compétences",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv--des-exemples-pour-presenter.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ft-efficace",
+      "publisher": "France Travail",
+      "title": "Comment rédiger un CV efficace et percutant",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/comment-rediger-un-cv-efficace-e.html",
+      "date": "",
+      "via": "page"
+    },
+    {
+      "id": "ft-formation",
+      "publisher": "France Travail",
+      "title": "CV : des exemples pour présenter votre rubrique formation",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv--des-exemples-pour-present-2.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ft-interets",
+      "publisher": "France Travail",
+      "title": "CV : des exemples pour présenter votre rubrique « Centres d'intérêt »",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv--des-exemples-pour-present-1.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ft-longue",
+      "publisher": "France Travail",
+      "title": "Comment faire son CV quand on a une longue carrière derrière soi ?",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/comment-faire-son-cv-quand-on-a.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "ft-trou",
+      "publisher": "France Travail",
+      "title": "Mon parcours n'est pas linéaire, pourquoi et comment le justifier ?",
+      "url": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/trou-dans-le-CV.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "in-age",
+      "publisher": "Indeed France",
+      "title": "Faut-il indiquer son âge sur un CV ?",
+      "url": "https://fr.indeed.com/conseils-carrieres/cv-lettres-motivation/cv-age",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "in-alternance",
+      "publisher": "Indeed France",
+      "title": "CV en vue d'une alternance : comment le créer",
+      "url": "https://fr.indeed.com/conseils-carrieres/cv-lettres-motivation/cv-alternance",
+      "date": "2026-01-12",
+      "via": "page"
+    },
+    {
+      "id": "jt-guide",
+      "publisher": "JobTeaser (guide URCA)",
+      "title": "Guide pratique : trouver un contrat en alternance",
+      "url": "https://assets.jobteaser.com/upload_file/uploads/2022_03_10_Guide_alternance.2026136928.pdf",
+      "date": "2022",
+      "via": "search"
+    },
+    {
+      "id": "jt-titre",
+      "publisher": "JobTeaser",
+      "title": "Le titre de CV : le détail qui n'en est pas un",
+      "url": "https://www.jobteaser.com/fr/advices/titre-de-cv",
+      "date": "2025-06-23",
+      "via": "page"
+    },
+    {
+      "id": "kpmg-cv",
+      "publisher": "KPMG Monaco",
+      "title": "Conseils CV",
+      "url": "https://kpmg.com/mc/fr/carrieres/conseils-cv.html",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "le-alternance",
+      "publisher": "L'Etudiant",
+      "title": "Faire un CV pour une alternance - Exemple et conseils",
+      "url": "https://www.letudiant.fr/jobsstages/lettres-de-motivation_1/faire-un-cv-pour-une-alternance-exemple-et-conseils.html",
+      "date": "2023-03-31",
+      "via": "page"
+    },
+    {
+      "id": "le-formations",
+      "publisher": "L'Etudiant",
+      "title": "Formations et diplômes dans un CV : comment présenter son cursus étudiant",
+      "url": "https://www.letudiant.fr/jobsstages/lettres-de-motivation_1/cv-comment-presenter-ses-formations-et-ses-diplomes-1.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "le-gagnant",
+      "publisher": "L'Etudiant",
+      "title": "Le CV gagnant : faites court et efficace pour décrocher un entretien",
+      "url": "https://www.letudiant.fr/jobsstages/lettres-de-motivation_1/le-cv-gagnant-faites-court-et-efficace-pour-decrocher-un-entretien.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "le-job",
+      "publisher": "L'Etudiant",
+      "title": "Exemple de CV pour un job étudiant : rubriques et mise en forme",
+      "url": "https://www.letudiant.fr/jobsstages/lettres-de-motivation_1/exemple-de-cv-pour-un-job-etudiant-rubriques-et-mise-en-forme.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "le-sansexp",
+      "publisher": "L'Etudiant",
+      "title": "Comment réaliser un CV sans expérience professionnelle ?",
+      "url": "https://www.letudiant.fr/jobsstages/comment-realiser-un-cv-avec-peu-d-experience-professionnelle.html",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "le-stages",
+      "publisher": "L'Etudiant",
+      "title": "Stages dans un CV : comment les inclure ?",
+      "url": "https://www.letudiant.fr/jobsstages/lettres-de-motivation_1/stages-dans-un-cv-comment-les-inclure.html",
+      "date": "2023-05-17",
+      "via": "page"
+    },
+    {
+      "id": "lf-l1221-6",
+      "publisher": "Légifrance",
+      "title": "Article L1221-6 du Code du travail",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900845/",
+      "date": "2008-05-01",
+      "via": "page"
+    },
+    {
+      "id": "lvmh-le",
+      "publisher": "L'Etudiant (interview: Anne-Laure Despeaux, LVMH)",
+      "title": "Entreprise préférée des diplômés en commerce : comment recrute LVMH ?",
+      "url": "https://www.letudiant.fr/jobsstages/nos-conseils/entreprise-preferee-des-diplomes-en-commerce-comment-recrute-lvmh.html",
+      "date": "2015-05-22",
+      "via": "page"
+    },
+    {
+      "id": "mck-blog",
+      "publisher": "McKinsey & Company (careers blog)",
+      "title": "What (not) to do: your resume when applying for McKinsey",
+      "url": "https://www.mckinsey.com/careers/life-at-mckinsey/our-culture-and-communities/careers-blog/amy-r",
+      "date": "2021",
+      "via": "search"
+    },
+    {
+      "id": "mck-int",
+      "publisher": "McKinsey & Company",
+      "title": "Interviewing at McKinsey",
+      "url": "https://www.mckinsey.com/careers/interviewing",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "michelin-tips",
+      "publisher": "Michelin",
+      "title": "Tips and advice for your application",
+      "url": "https://jobs.michelinman.com/your-professional-journey/tips-and-advice-for-your-application",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "safran-faq",
+      "publisher": "Safran",
+      "title": "Comment postuler en stage ou alternance chez Safran ?",
+      "url": "https://www.safran-group.com/fr/faq/comment-postuler-stage-alternance-safran",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "se-2018",
+      "publisher": "Schneider Electric (blog)",
+      "title": "Applying for a role at Schneider Electric – the Dos and Don'ts",
+      "url": "https://blog.se.com/life-at-schneider-electric/2018/10/16/applying-for-a-role-the-dos-and-donts",
+      "date": "2018-10-16",
+      "via": "search"
+    },
+    {
+      "id": "se-2021",
+      "publisher": "Schneider Electric (blog)",
+      "title": "5 Tips for Getting an Internship at Schneider Electric",
+      "url": "https://blog.se.com/life-at-schneider-electric/2021/07/28/5-tips-to-get-an-internship",
+      "date": "2021-07-28",
+      "via": "search"
+    },
+    {
+      "id": "se-2025",
+      "publisher": "Schneider Electric (blog)",
+      "title": "Schneider Electric careers: 5 tips to stand out before you apply",
+      "url": "https://blog.se.com/life-at-schneider-electric/2025/12/19/schneider-electric-careers-5-tips-to-stand-out-before-you-apply/",
+      "date": "2025-12-19",
+      "via": "search"
+    },
+    {
+      "id": "sopra-tips",
+      "publisher": "Sopra Steria",
+      "title": "Recruitment and interview tips",
+      "url": "https://careers.soprasteria.com/recruitment-and-interview-tips",
+      "date": "2025",
+      "via": "page"
+    },
+    {
+      "id": "su-comp",
+      "publisher": "Sorbonne Université",
+      "title": "Conférence « Identifier vos compétences »",
+      "url": "https://www.sorbonne-universite.fr/sites/default/files/media/2022-01/Conf%C3%A9rence%20%20identifier%20vos%20comp%C3%A9tences%2014%20d%C3%A9cembre%202021.pdf",
+      "date": "2021-12-14",
+      "via": "search"
+    },
+    {
+      "id": "thales-apply",
+      "publisher": "Thales",
+      "title": "How to apply?",
+      "url": "https://careers.thalesgroup.com/global/en/candidate-how-to-apply",
+      "date": "2026",
+      "via": "page"
+    },
+    {
+      "id": "thales-wttj",
+      "publisher": "Welcome to the Jungle (page Thales)",
+      "title": "Recrutement et offres d'emploi chez Thales",
+      "url": "https://www.welcometothejungle.com/fr/pages/travailler-chez-thales",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "total-faq",
+      "publisher": "TotalEnergies",
+      "title": "FAQ carrières",
+      "url": "https://careers.totalenergies.com/faq",
+      "date": "",
+      "via": "search"
+    },
+    {
+      "id": "wttj-7",
+      "publisher": "Welcome to the Jungle",
+      "title": "7 conseils de recruteurs pour pimper son CV en 2026",
+      "url": "https://www.welcometothejungle.com/fr/articles/7-conseils-de-recruteurs-pour-pimper-son-cv",
+      "date": "2026",
+      "via": "search"
+    },
+    {
+      "id": "wttj-algo",
+      "publisher": "Welcome to the Jungle",
+      "title": "4 conseils pour séduire les algorithmes qui trient les CV",
+      "url": "https://www.welcometothejungle.com/fr/articles/cv-optimisation-algorithmes",
+      "date": "2020-11-03",
+      "via": "page"
+    },
+    {
+      "id": "wttj-mep",
+      "publisher": "Welcome to the Jungle",
+      "title": "Mise en page du CV : conseils, astuces et exemples",
+      "url": "https://www.welcometothejungle.com/fr/articles/reussir-mise-en-page-cv",
+      "date": "",
+      "via": "search"
+    }
+  ],
+  "rules": [
+    {
+      "id": "len-one-page-student",
+      "text": "Keep the CV to one page.",
+      "category": "length",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-2pages",
+        "le-gagnant",
+        "jt-guide",
+        "apec-az"
+      ]
+    },
+    {
+      "id": "len-one-page-junior",
+      "text": "Stay on one page while you have less than about ten years of experience.",
+      "category": "length",
+      "strength": "advice",
+      "purposes": [
+        "cdi"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-2pages",
+        "apec-az"
+      ]
+    },
+    {
+      "id": "len-two-pages-max",
+      "text": "Never go beyond two pages; use a second page only after about ten years of varied experience, with the most relevant information on page one.",
+      "category": "length",
+      "strength": "must",
+      "purposes": [
+        "cdi"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-2pages",
+        "ft-longue"
+      ]
+    },
+    {
+      "id": "len-academic",
+      "text": "For an academic post, keep the CV itself to two pages and put the full list of publications in an annex.",
+      "category": "length",
+      "strength": "advice",
+      "purposes": [
+        "recherche"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "cnrs-cand",
+        "abg-dc"
+      ]
+    },
+    {
+      "id": "len-anglophone",
+      "text": "Follow the target country's length: one to two pages for the UK, the US and Canada.",
+      "category": "length",
+      "strength": "advice",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-anglais"
+      ]
+    },
+    {
+      "id": "struct-reverse-chrono",
+      "text": "List experience and education from the most recent to the oldest.",
+      "category": "structure",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "apec-exp",
+        "ft-efficace",
+        "le-formations"
+      ]
+    },
+    {
+      "id": "struct-standard-headings",
+      "text": "Use standard section titles (Expérience professionnelle, Formation, Compétences, Langues) so recruiters and screening software find each part.",
+      "category": "structure",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "apec-ats",
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "struct-education-first",
+      "text": "Put Education before Experience while you are a student or a recent graduate with little experience.",
+      "category": "structure",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-formations",
+        "ft-efficace",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "struct-experience-first",
+      "text": "Once you have real work experience, put Experience first and keep Education short.",
+      "category": "structure",
+      "strength": "advice",
+      "purposes": [
+        "cdi"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-efficace",
+        "ft-formation"
+      ]
+    },
+    {
+      "id": "struct-internships-visible",
+      "text": "Put internships in the Experience section (or a dedicated Stages section), never hidden under Education, each with a precise job title rather than \"Stage en finance\".",
+      "category": "structure",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-stages"
+      ]
+    },
+    {
+      "id": "struct-thesis-as-experience",
+      "text": "Present the PhD as professional experience: a research project with its methods, results and skills, not only as a degree.",
+      "category": "structure",
+      "strength": "must",
+      "purposes": [
+        "recherche"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "abg-afterdoc",
+        "su-comp"
+      ]
+    },
+    {
+      "id": "struct-two-research-versions",
+      "text": "Keep two versions: an academic CV with publications for research posts, and a skills-and-results CV for companies.",
+      "category": "structure",
+      "strength": "advice",
+      "purposes": [
+        "recherche"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "su-comp",
+        "abg-afterdoc",
+        "cnrs-cand"
+      ]
+    },
+    {
+      "id": "title-target-role",
+      "text": "Head the CV with the title of the job you are applying for, not the one you hold now.",
+      "category": "title",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "jt-titre",
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "title-stage",
+      "text": "For an internship, say so in the title with the field and the dates, e.g. \"Recherche stage de 6 mois en data, à partir de janvier 2027\".",
+      "category": "title",
+      "strength": "must",
+      "purposes": [
+        "stage"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "jt-titre"
+      ]
+    },
+    {
+      "id": "title-alternance",
+      "text": "For a work-study position, name the role, the contract (apprentissage or professionnalisation) and the rhythm in the title or the headline, e.g. \"Développeur web en alternance, 3 semaines entreprise / 1 semaine école\".",
+      "category": "title",
+      "strength": "must",
+      "purposes": [
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-alternance",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "title-spontaneous",
+      "text": "For a spontaneous application, say so in the title (\"Candidature spontanée – <role>\").",
+      "category": "title",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": false,
+      "sources": [
+        "jt-titre"
+      ]
+    },
+    {
+      "id": "headline-summary",
+      "text": "Under the title, add a two- or three-line summary (accroche) of your objective and your strongest skills.",
+      "category": "title",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-efficace",
+        "apec-exp",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "availability-contract",
+      "text": "State when you are available and the contract you want (stage, alternance, CDI, CDD).",
+      "category": "content",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "jt-titre"
+      ],
+      "note": "Danone's recruiters give the same advice: see its pack."
+    },
+    {
+      "id": "availability-contract-cdi",
+      "text": "State when you are available and the contract you want.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "cdi"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": false,
+      "sources": [
+        "jt-titre"
+      ]
+    },
+    {
+      "id": "content-results",
+      "text": "Describe what you achieved, with results and figures, not a list of tasks.",
+      "category": "content",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "apec-exp",
+        "le-stages",
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "wording-action-verbs",
+      "text": "Start each bullet with an action verb (créer, organiser, analyser, piloter).",
+      "category": "wording",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-stages",
+        "apec-exp",
+        "le-alternance"
+      ]
+    },
+    {
+      "id": "content-relevant-only",
+      "text": "Keep the experiences and internships that matter for the offer; group older or unrelated ones in one short line.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-stages",
+        "apec-exp"
+      ]
+    },
+    {
+      "id": "content-required-internships",
+      "text": "Always list the internships your degree requires.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-stages"
+      ]
+    },
+    {
+      "id": "content-student-jobs",
+      "text": "With little experience, include student jobs, volunteering, associations and projects: they show reliability and skills.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-sansexp",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "content-projects",
+      "text": "Put academic or personal projects forward with what you built and the result.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-alternance"
+      ]
+    },
+    {
+      "id": "content-education-detail",
+      "text": "For each degree give the year, the exact title and the school; add key courses only when they match the job, and don't go back to the collège or the brevet.",
+      "category": "education",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-formations",
+        "ft-efficace"
+      ]
+    },
+    {
+      "id": "content-alternance-school",
+      "text": "Name the school and the diploma you are preparing (BTS, BUT, licence, master…), with its dates.",
+      "category": "education",
+      "strength": "must",
+      "purposes": [
+        "alternance"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-alternance",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "content-research-transfer",
+      "text": "Translate research into company terms: methods, project management, teamwork, results; leave out jargon only your peers would understand.",
+      "category": "content",
+      "strength": "must",
+      "purposes": [
+        "recherche"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "abg-afterdoc",
+        "su-comp",
+        "apec-doc"
+      ]
+    },
+    {
+      "id": "content-academic-items",
+      "text": "For an academic post, list publications, talks and teaching, and give the thesis jury and where it was defended.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "recherche"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "cnrs-cand"
+      ]
+    },
+    {
+      "id": "content-international",
+      "text": "Put languages, stays and work abroad forward: they are major assets for a V.I.E or an international role.",
+      "category": "content",
+      "strength": "must",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "bf-vie"
+      ]
+    },
+    {
+      "id": "content-international-adapt",
+      "text": "Adapt the CV to each company and country (sector, international development, current news).",
+      "category": "tailoring",
+      "strength": "advice",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "bf-vie"
+      ]
+    },
+    {
+      "id": "lang-cefr",
+      "text": "Give language levels on the European scale (A1 to C2) or with a certification (TOEIC, TOEFL, IELTS), never \"lu, écrit, parlé\" or \"basic\".",
+      "category": "languages",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-formations",
+        "ft-competences",
+        "le-alternance"
+      ]
+    },
+    {
+      "id": "lang-no-gauges",
+      "text": "No gauges, stars or bars for skills or languages: screening software can't read them and they say nothing precise.",
+      "category": "layout",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "skills-precise",
+      "text": "Name concrete tools and skills (software, programming languages, methods) the way the offer names them; \"gestion de projet\" alone is too vague.",
+      "category": "skills",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-algo",
+        "ft-competences"
+      ]
+    },
+    {
+      "id": "skills-few",
+      "text": "Keep the skills section to the ones the job asks for.",
+      "category": "skills",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "interests-specific",
+      "text": "Keep interests short (about three), specific and linked to the job or to soft skills; avoid vague entries such as \"cinéma, voyages\".",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-interets",
+        "ft-efficace"
+      ]
+    },
+    {
+      "id": "ats-single-column",
+      "text": "Use a linear, single-column layout: no tables, text boxes, multiple columns or images that carry text.",
+      "category": "ats",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "apec-ats",
+        "wttj-mep"
+      ]
+    },
+    {
+      "id": "ats-offer-keywords",
+      "text": "Use the exact words of the offer for the skills and tools you really have.",
+      "category": "ats",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-algo",
+        "apec-ats",
+        "jt-guide"
+      ]
+    },
+    {
+      "id": "ats-no-hidden-text",
+      "text": "Never hide keywords in white or invisible text.",
+      "category": "ats",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "jt-guide"
+      ]
+    },
+    {
+      "id": "ats-no-logos",
+      "text": "Write company and school names as text, not as logos.",
+      "category": "ats",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "file-pdf",
+      "text": "Send a PDF made from text (not a scanned image).",
+      "category": "file",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": true,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-alternance",
+        "jt-guide",
+        "wttj-mep"
+      ]
+    },
+    {
+      "id": "layout-sober",
+      "text": "Keep the layout sober and airy: one or two fonts, few colours, bold only for what matters.",
+      "category": "layout",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-efficace",
+        "wttj-mep",
+        "wttj-algo"
+      ]
+    },
+    {
+      "id": "layout-font-size",
+      "text": "Body text between 10 and 12 points.",
+      "category": "layout",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-mep"
+      ]
+    },
+    {
+      "id": "layout-print",
+      "text": "Check that the colours read well on screen and printed in greyscale.",
+      "category": "layout",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": false,
+      "sources": [
+        "ft-efficace"
+      ]
+    },
+    {
+      "id": "personal-contact",
+      "text": "In the header: name, phone, professional email, city and LinkedIn; a full postal address is not needed.",
+      "category": "personal",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-job",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "personal-no-family",
+      "text": "Never put marital status, children or a pregnancy on the CV.",
+      "category": "personal",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ddd-guide",
+        "lf-l1221-6"
+      ]
+    },
+    {
+      "id": "personal-no-age",
+      "text": "Leave out the date of birth and the age: recruiters may not use them, and they can count against you.",
+      "category": "personal",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "other",
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ddd-age",
+        "in-age",
+        "lf-l1221-6"
+      ],
+      "note": "Indeed notes the age can help for a first job or a stage; the person decides."
+    },
+    {
+      "id": "photo-optional",
+      "text": "A photo is optional in France: if you add one, make it recent and professional (neutral background, work clothes, face centred).",
+      "category": "photo",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-job",
+        "in-alternance",
+        "ddd-photo"
+      ],
+      "note": "The Défenseur des droits says employers should not require a photo."
+    },
+    {
+      "id": "photo-none-anglophone",
+      "text": "No photo on a CV for the UK, the US or Canada.",
+      "category": "photo",
+      "strength": "must",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-anglais"
+      ]
+    },
+    {
+      "id": "honesty",
+      "text": "Never invent or inflate an experience, a skill, a result or a degree: the CV is checked in interviews.",
+      "category": "honesty",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "in-alternance",
+        "le-stages",
+        "bf-blog"
+      ]
+    },
+    {
+      "id": "spelling",
+      "text": "Zero spelling mistakes: proofread and have someone else reread; one mistake can eliminate the CV.",
+      "category": "wording",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "le-gagnant",
+        "le-alternance",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "tailor-each-offer",
+      "text": "Adapt the CV to each offer: title, summary, keywords and the order of experiences.",
+      "category": "tailoring",
+      "strength": "must",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "wttj-7",
+        "le-gagnant",
+        "jt-guide"
+      ]
+    },
+    {
+      "id": "linkedin-consistent",
+      "text": "Keep LinkedIn consistent with the CV and give its link.",
+      "category": "online",
+      "strength": "advice",
+      "purposes": [
+        "stage",
+        "alternance",
+        "cdi",
+        "recherche",
+        "international",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-efficace",
+        "in-alternance"
+      ]
+    },
+    {
+      "id": "gaps-explain",
+      "text": "Explain a gap honestly (training, project, family) in a short line or in the cover letter rather than hiding it.",
+      "category": "content",
+      "strength": "advice",
+      "purposes": [
+        "cdi",
+        "other"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": false,
+      "sources": [
+        "ft-trou"
+      ]
+    },
+    {
+      "id": "intl-language",
+      "text": "Write the CV in the language of the offer; give local equivalents for degrees and explain French schools instead of translating their names literally.",
+      "category": "international",
+      "strength": "must",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-anglais"
+      ]
+    },
+    {
+      "id": "intl-us-personal",
+      "text": "For the US and Canada: no photo, date of birth, marital status, nationality or sex on the CV.",
+      "category": "personal",
+      "strength": "must",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": true,
+      "sources": [
+        "ft-anglais"
+      ]
+    },
+    {
+      "id": "intl-references",
+      "text": "For the UK, give two or three references; for the US, \"References available on request\" is enough.",
+      "category": "international",
+      "strength": "advice",
+      "purposes": [
+        "international"
+      ],
+      "ats": false,
+      "kind": "cv",
+      "default": false,
+      "sources": [
+        "ft-anglais"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "accenture",
+      "name": "Accenture",
+      "aliases": [
+        "Accenture"
+      ],
+      "sector": "Consulting and IT services",
+      "rules": [
+        {
+          "id": "accenture-ai",
+          "text": "AI may polish grammar, tone and structure, but generating false or misleading experience, skills or qualifications leads to disqualification; Accenture says it uses AI detection.",
+          "category": "honesty",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "acc-ai"
+          ]
+        },
+        {
+          "id": "accenture-proofread",
+          "text": "Mix style and content to catch attention, and proofread.",
+          "category": "wording",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "acc-tips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "airbus",
+      "name": "Airbus",
+      "aliases": [
+        "Airbus",
+        "Airbus Helicopters",
+        "Airbus Defence and Space"
+      ],
+      "sector": "Aerospace",
+      "rules": [
+        {
+          "id": "airbus-ai",
+          "text": "AI may help with wording and finding the offer's keywords, but the final CV must be your own work: no copied AI text, no invented skills or experience.",
+          "category": "honesty",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "airbus-faq"
+          ]
+        },
+        {
+          "id": "airbus-english",
+          "text": "English is Airbus' business language: have an English version ready; the offer says when a local language is also required.",
+          "category": "international",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "airbus-faq"
+          ]
+        },
+        {
+          "id": "airbus-focus",
+          "text": "Apply to the roles that closely match your skills rather than to many at once.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "airbus-faq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axa",
+      "name": "AXA",
+      "aliases": [
+        "AXA"
+      ],
+      "sector": "Insurance",
+      "rules": [
+        {
+          "id": "axa-language",
+          "text": "Write the CV in the same language as the job description.",
+          "category": "international",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "axa-faq"
+          ]
+        },
+        {
+          "id": "axa-length",
+          "text": "More than one page is fine, but keep it succinct and relevant, with the key information on the first page.",
+          "category": "length",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "axa-faq"
+          ]
+        },
+        {
+          "id": "axa-projects",
+          "text": "Show past projects as attachments or links.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "axa-faq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bain",
+      "name": "Bain & Company",
+      "aliases": [
+        "Bain & Company",
+        "Bain & Co"
+      ],
+      "sector": "Strategy consulting",
+      "rules": [
+        {
+          "id": "bain-results",
+          "text": "Don't just list responsibilities: show what changed because you were involved.",
+          "category": "content",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bain-blog"
+          ]
+        },
+        {
+          "id": "bain-extracurricular",
+          "text": "Show initiative and teamwork through projects, sports teams, part-time jobs, volunteering or research.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bain-blog"
+          ]
+        },
+        {
+          "id": "bain-ai",
+          "text": "Use AI only to check grammar and spelling in the CV.",
+          "category": "honesty",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bain-london"
+          ]
+        },
+        {
+          "id": "bain-cover-letter",
+          "text": "A cover letter is not needed for London's Associate Consultant role but may be for other offices: check the office.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "bain-london"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcg",
+      "name": "BCG",
+      "aliases": [
+        "Boston Consulting Group",
+        "BCG"
+      ],
+      "sector": "Strategy consulting",
+      "rules": [
+        {
+          "id": "bcg-one-page",
+          "text": "A one-page, business-style resume.",
+          "category": "length",
+          "strength": "must",
+          "purposes": [
+            "recherche",
+            "stage",
+            "cdi"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bcg-adv"
+          ]
+        },
+        {
+          "id": "bcg-sections",
+          "text": "Clear sections (education, work experience, language skills, personal interests): clarity and structure over quantity.",
+          "category": "structure",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bcg-ch"
+          ]
+        },
+        {
+          "id": "bcg-drive",
+          "text": "Show what drives you outside work: passions, projects, experiences that shaped you.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bcg-ch"
+          ]
+        },
+        {
+          "id": "bcg-tailor",
+          "text": "Tailor the resume to each role you apply to.",
+          "category": "tailoring",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bcg-faq"
+          ]
+        },
+        {
+          "id": "bcg-cover-letter",
+          "text": "A cover letter is optional; if you send one, one page at most with a clear structure.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "bcg-ch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bnp-paribas",
+      "name": "BNP Paribas",
+      "aliases": [
+        "BNP Paribas",
+        "BNP"
+      ],
+      "sector": "Banking",
+      "rules": [
+        {
+          "id": "bnp-glance",
+          "text": "The CV should show at a glance your level of experience and the skills that match the job; write the title of the job you want.",
+          "category": "title",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bnp-fr"
+          ]
+        },
+        {
+          "id": "bnp-structure",
+          "text": "Easy to read: bullet points, short sentences, a clear structure, the most relevant experience at the top.",
+          "category": "layout",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bnp-uk"
+          ]
+        },
+        {
+          "id": "bnp-linkedin",
+          "text": "Keep LinkedIn up to date with your missions and the skills you used.",
+          "category": "online",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "bnp-fr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini",
+      "aliases": [
+        "Capgemini",
+        "Capgemini Invent",
+        "Sogeti"
+      ],
+      "sector": "Consulting and IT services",
+      "rules": [
+        {
+          "id": "capg-cv-required",
+          "text": "The CV is required; the cover letter is optional.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "capg-process"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "danone",
+      "name": "Danone",
+      "aliases": [
+        "Danone"
+      ],
+      "sector": "Food",
+      "rules": [
+        {
+          "id": "danone-no-personal",
+          "text": "Remove unnecessary information such as age or full address.",
+          "category": "personal",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "danone-advice"
+          ]
+        },
+        {
+          "id": "danone-availability",
+          "text": "Be clear about your start date and the contract you want (CDI, CDD, alternance, stage).",
+          "category": "content",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "danone-advice"
+          ]
+        },
+        {
+          "id": "danone-languages",
+          "text": "Never write \"basic\" for a language: use Intermediate, Fluent or Bilingual and give TOEIC or TOEFL scores.",
+          "category": "languages",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "danone-advice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "aliases": [
+        "Decathlon"
+      ],
+      "sector": "Retail (sport)",
+      "rules": [
+        {
+          "id": "decathlon-bottom",
+          "text": "Decathlon's recruiters read the CV from the bottom: make the last section (sports, interests, personality) count.",
+          "category": "structure",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "decathlon-ft"
+          ]
+        },
+        {
+          "id": "decathlon-sport",
+          "text": "Show your passion for sport, with the sports you practise: it matters for every profile.",
+          "category": "content",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "decathlon-ft"
+          ]
+        },
+        {
+          "id": "decathlon-video",
+          "text": "A video CV is accepted, depending on the recruiter.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "decathlon-ft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte",
+      "aliases": [
+        "Deloitte",
+        "Monitor Deloitte"
+      ],
+      "sector": "Audit and consulting",
+      "rules": [
+        {
+          "id": "deloitte-apply",
+          "text": "Apply through the careers site for a given offer; for a spontaneous application, email rejoindre@deloitte.fr and say clearly what you want.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "deloitte-join"
+          ]
+        },
+        {
+          "id": "deloitte-timing",
+          "text": "Recruiting peaks in September and January: send the CV about six months ahead.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "cdi"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "deloitte-jt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edf",
+      "name": "EDF",
+      "aliases": [
+        "EDF",
+        "Électricité de France",
+        "Electricite de France"
+      ],
+      "sector": "Energy",
+      "rules": [
+        {
+          "id": "edf-one-page",
+          "text": "Ideally one page: a recruiter spends about 40 seconds on a CV.",
+          "category": "length",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "edf-cv"
+          ]
+        },
+        {
+          "id": "edf-proofread",
+          "text": "Have the CV proofread: spelling mistakes hurt your credibility.",
+          "category": "wording",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "edf-cv"
+          ]
+        },
+        {
+          "id": "edf-sober",
+          "text": "Adapt the CV to each offer; sobriety works better than excessive originality.",
+          "category": "layout",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "edf-cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ey",
+      "name": "EY",
+      "aliases": [
+        "EY",
+        "Ernst & Young",
+        "EY-Parthenon"
+      ],
+      "sector": "Audit and consulting",
+      "rules": [
+        {
+          "id": "ey-one-per-offer",
+          "text": "Each offer needs its own application.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "ey-hire"
+          ]
+        },
+        {
+          "id": "ey-parthenon",
+          "text": "For EY-Parthenon (strategy), send a CV and a cover letter.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "ey-parthenon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kpmg",
+      "name": "KPMG",
+      "aliases": [
+        "KPMG"
+      ],
+      "sector": "Audit and consulting",
+      "rules": [
+        {
+          "id": "kpmg-one-page",
+          "text": "Try to keep the CV to one page.",
+          "category": "length",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "kpmg-cv"
+          ]
+        },
+        {
+          "id": "kpmg-header",
+          "text": "Header: name, phone number, email address and the city you live in.",
+          "category": "personal",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "kpmg-cv"
+          ]
+        },
+        {
+          "id": "kpmg-sections",
+          "text": "At least these sections: header, education (with graduation dates), experience, and activities, leadership roles and interests.",
+          "category": "structure",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "kpmg-cv"
+          ]
+        },
+        {
+          "id": "kpmg-quantify",
+          "text": "Describe your achievements and quantify your experience.",
+          "category": "content",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "kpmg-cv"
+          ]
+        },
+        {
+          "id": "kpmg-tailor",
+          "text": "Adapt the content to the role; use uniform formatting and professional language.",
+          "category": "tailoring",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "kpmg-cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lvmh",
+      "name": "LVMH",
+      "aliases": [
+        "LVMH",
+        "Louis Vuitton",
+        "Christian Dior",
+        "Dior",
+        "Moët Hennessy",
+        "Sephora",
+        "Givenchy",
+        "Fendi",
+        "Guerlain",
+        "Bulgari",
+        "Tiffany & Co"
+      ],
+      "sector": "Luxury",
+      "rules": [
+        {
+          "id": "lvmh-maison",
+          "text": "Apply to a specific Maison and role, not to \"LVMH\": recruiting is done by each Maison.",
+          "category": "tailoring",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "lvmh-le"
+          ]
+        },
+        {
+          "id": "lvmh-languages",
+          "text": "Several languages and a multicultural sensitivity are appreciated, though not required.",
+          "category": "languages",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "lvmh-le"
+          ]
+        },
+        {
+          "id": "lvmh-project",
+          "text": "Show a clear professional project and the wish to work in luxury.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "lvmh-le"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mckinsey",
+      "name": "McKinsey & Company",
+      "aliases": [
+        "McKinsey & Company",
+        "McKinsey"
+      ],
+      "sector": "Strategy consulting",
+      "rules": [
+        {
+          "id": "mck-impact",
+          "text": "For each role, say what you did and why it mattered; teamwork and leadership count.",
+          "category": "content",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "mck-blog"
+          ]
+        },
+        {
+          "id": "mck-quantify",
+          "text": "Quantify the results you created, including in extracurricular activities.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "mck-blog"
+          ]
+        },
+        {
+          "id": "mck-non-corporate",
+          "text": "Internships, volunteering, part-time jobs and military service are valid experience.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "mck-blog"
+          ]
+        },
+        {
+          "id": "mck-clean",
+          "text": "Concise, clear, consistent and clean; put awards, honours and fellowships forward. A skills section is optional.",
+          "category": "layout",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "mck-blog"
+          ]
+        },
+        {
+          "id": "mck-honest",
+          "text": "Polishing is fine; exaggerating or claiming achievements that aren't yours is not.",
+          "category": "honesty",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "mck-int"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "michelin",
+      "name": "Michelin",
+      "aliases": [
+        "Michelin"
+      ],
+      "sector": "Manufacturing (tyres)",
+      "rules": [
+        {
+          "id": "michelin-length",
+          "text": "No more than two pages: a recruiter scans a CV in 6 to 8 seconds.",
+          "category": "length",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        },
+        {
+          "id": "michelin-keywords",
+          "text": "Use the keywords of the job posting: more and more employers scan CVs automatically.",
+          "category": "ats",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        },
+        {
+          "id": "michelin-numbers",
+          "text": "Support achievements with numbers and strong verbs.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        },
+        {
+          "id": "michelin-format",
+          "text": "A standardized, clean format that doesn't change along the document; two fonts at most.",
+          "category": "layout",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        },
+        {
+          "id": "michelin-skills",
+          "text": "Four to six skills related to the job.",
+          "category": "skills",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        },
+        {
+          "id": "michelin-personal",
+          "text": "Avoid personal details such as home address, age or religion; everything must be true and easy to prove.",
+          "category": "personal",
+          "strength": "must",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "michelin-tips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safran",
+      "name": "Safran",
+      "aliases": [
+        "Safran"
+      ],
+      "sector": "Aerospace and defence",
+      "rules": [
+        {
+          "id": "safran-tool",
+          "text": "Internship and work-study applications count only when sent through the online tool, even after a spontaneous one.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "safran-faq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schneider-electric",
+      "name": "Schneider Electric",
+      "aliases": [
+        "Schneider Electric"
+      ],
+      "sector": "Energy management",
+      "rules": [
+        {
+          "id": "se-scannable",
+          "text": "A scannable CV: bullet points and relevant keywords, no filler.",
+          "category": "layout",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "se-2025"
+          ]
+        },
+        {
+          "id": "se-work-rights",
+          "text": "State your work rights or visa status.",
+          "category": "personal",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "se-2025"
+          ]
+        },
+        {
+          "id": "se-length",
+          "text": "Going past one page is fine when the extra content matters; keep it concise and tailored, hobbies at the end.",
+          "category": "length",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "se-2018"
+          ]
+        },
+        {
+          "id": "se-check",
+          "text": "Check your email and phone number, and that the file still looks right once uploaded.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "se-2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sopra-steria",
+      "name": "Sopra Steria",
+      "aliases": [
+        "Sopra Steria"
+      ],
+      "sector": "Consulting and IT services",
+      "rules": [
+        {
+          "id": "sopra-tailor",
+          "text": "Tailor the CV and cover letter to the skills and experience the role needs.",
+          "category": "tailoring",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "sopra-tips"
+          ]
+        },
+        {
+          "id": "sopra-examples",
+          "text": "Back achievements with concrete examples.",
+          "category": "content",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "cv",
+          "default": true,
+          "sources": [
+            "sopra-tips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thales",
+      "name": "Thales",
+      "aliases": [
+        "Thales",
+        "Thales Alenia Space"
+      ],
+      "sector": "Aerospace and defence",
+      "rules": [
+        {
+          "id": "thales-campaigns",
+          "text": "Two campaigns a year: alternance from March to the end of September, internships (3 to 6 months) from October to the end of February.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "thales-wttj"
+          ]
+        },
+        {
+          "id": "thales-online",
+          "text": "Apply online with your CV or social profile; a recruiter assesses it against the role's requirements.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "thales-apply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "totalenergies",
+      "name": "TotalEnergies",
+      "aliases": [
+        "TotalEnergies",
+        "Total Energies"
+      ],
+      "sector": "Energy",
+      "rules": [
+        {
+          "id": "total-final",
+          "text": "The CV and cover letter attached to an application can't be changed after you send it: check them first.",
+          "category": "application",
+          "strength": "advice",
+          "purposes": [
+            "stage",
+            "alternance",
+            "cdi",
+            "recherche",
+            "international",
+            "other"
+          ],
+          "kind": "application",
+          "default": true,
+          "sources": [
+            "total-faq"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed": "2026-11-07: every rule kept after review",
+  "choices": {
+    "purposes": [],
+    "off": [],
+    "companies": []
+  },
+  "about": "This folder's copy of the French CV rule bank, written by the Job Pipeline dashboard. Edit it freely: the dashboard never overwrites it. `choices` holds what you chose in the CV studio."
+}
