@@ -39,9 +39,38 @@
     },
     "jobteaser:4695250f-e3f9-433f-bc19-db8f96e11c58": {
       "pipeline": {
-        "date": "2026-12-18 19:49",
+        "cost_usd": null,
+        "date": "2026-12-18 19:53",
+        "engine": "agy",
+        "files": [
+          {
+            "kind": "Evaluation report",
+            "path": "/tmp/career-ops/reports/002-vinci-2026-12-18.md"
+          },
+          {
+            "kind": "Job description",
+            "path": "/tmp/career-ops/jds/002-vinci-2026-136033.md"
+          }
+        ],
         "log": "/data/logs/20261218-194946-01-vinci-charge-e-de-mission-data-et-rse-f-.jsonl",
-        "status": "interrupted"
+        "minutes": 3.3,
+        "pending": [
+          "Override Skip decision (score 2.2/5) and generate a tailored LaTeX CV / cover letter PDF anyway, or leave this posting skipped?",
+          "Clarify work authorization for France/EU and reconcile config/profile.yml (location.visa_status: \"no\" vs location.needs_sponsorship: false while location.country is \"Algeria\").",
+          "Confirm target role archetypes (modes/_profile.md is missing and config/profile.yml target_roles.primary is empty): should Data/BI or CSR/ESG roles be targeted alongside CS/Software/Networks/AI?",
+          "Confirm Master 2 (Bac+5) completion status and exact graduation/enrollment dates for Bachelor's and Master's 1st Year RSD in cv.md.",
+          "Confirm applied Power BI/Excel experience (projects/metrics) and CEFR language levels (A1–C2) for English, French, and Arabic to add accurately to cv.md.",
+          "Confirm openness to a 12-month CDD in Nanterre and real minimum gross compensation target (config/profile.yml target_range \"0 - 1000\" EUR specifies no period)."
+        ],
+        "report": "/tmp/career-ops/reports/002-vinci-2026-12-18.md",
+        "score": 2.2,
+        "session_id": "56ad5bb3-7a86-4218-91db-0cc2d71fbfe3",
+        "status": "done",
+        "summary": "Evaluated VINCI — Chargé(e) de mission Data et RSE F/H (ref 2026-136033, CDD 12 months, Nanterre, France) and scored 2.2/5 (Skip, High Confidence legitimacy, unstated work auth); skipped PDF generation below the 3.0 gate, saved the full report and verbatim JD archive, and merged tracker row #2.",
+        "tracker": {
+          "num": "2",
+          "status": "Evaluated"
+        }
       }
     }
   },
