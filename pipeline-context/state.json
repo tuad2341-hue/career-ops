@@ -36,6 +36,13 @@
           "status": "Evaluated"
         }
       }
+    },
+    "jobteaser:4695250f-e3f9-433f-bc19-db8f96e11c58": {
+      "pipeline": {
+        "date": "2026-12-18 19:49",
+        "log": "/data/logs/20261218-194946-01-vinci-charge-e-de-mission-data-et-rse-f-.jsonl",
+        "status": "interrupted"
+      }
     }
   },
   "queue": []
