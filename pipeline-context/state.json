@@ -1,4 +1,12 @@
 {
-  "offers": {},
+  "offers": {
+    "jobteaser:189fb6f2-46cb-4843-b802-a579a88f74cf": {
+      "pipeline": {
+        "date": "2026-12-18 19:38",
+        "log": "/data/logs/20261218-193816-01-bmw-group-praktikant-transportlogistik-t.jsonl",
+        "status": "interrupted"
+      }
+    }
+  },
   "queue": []
 }
