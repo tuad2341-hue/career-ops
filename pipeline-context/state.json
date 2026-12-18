@@ -2,9 +2,39 @@
   "offers": {
     "jobteaser:189fb6f2-46cb-4843-b802-a579a88f74cf": {
       "pipeline": {
-        "date": "2026-12-18 19:38",
+        "cost_usd": null,
+        "date": "2026-12-18 19:41",
+        "engine": "agy",
+        "files": [
+          {
+            "kind": "Evaluation report",
+            "path": "/tmp/career-ops/reports/001-bmw-group-2026-12-18.md"
+          },
+          {
+            "kind": "Job description",
+            "path": "/tmp/career-ops/jds/001-bmw-group-199199.md"
+          }
+        ],
         "log": "/data/logs/20261218-193816-01-bmw-group-praktikant-transportlogistik-t.jsonl",
-        "status": "interrupted"
+        "minutes": 3.3,
+        "pending": [
+          "Confirm German/EU work authorization: config/profile.yml lists country \"Algeria\" and visa_status \"no\" alongside needs_sponsorship: false, while this role is in Munich, Germany with possible travel to European plants (starting 2027-02-15) and states nothing about sponsorship.",
+          "Confirm German language proficiency (CEFR level): the JD requires very good spoken and written German (\"Sehr gute Deutsch- und gute Englischkenntnisse in Wort und Schrift\"), which is absent from cv.md (only English, French, and Arabic are listed).",
+          "Confirm whether you hold a Class B driver's license (\"Führerschein Klasse B\") valid in Germany/EU; it is not listed in cv.md or config/profile.yml.",
+          "Create/populate modes/_profile.md and config/profile.yml target_roles.primary (currently missing/empty, so North Star alignment defaulted to _shared.md AI archetypes at 1/5).",
+          "Confirm whether to keep the Skip decision (2.0/5, below the 3.0 PDF gate and 4.0 Apply line) or override and generate a tailored LaTeX CV/PDF.",
+          "Optional cv.md clarifications: confirm Word/PowerPoint proficiency (only Excel and PowerBI are listed), degree start/graduation dates, and any academic/personal projects beyond the CNN thesis.",
+          "If overriding Skip, clarify the 5 missing role-clarity items flagged by role-clarity.mjs (scope, deliverables/format, 3-6 month success criteria, coordinating teams, delivery cadence) during screening."
+        ],
+        "report": "/tmp/career-ops/reports/001-bmw-group-2026-12-18.md",
+        "score": 2,
+        "session_id": "39e8b2d6-c533-4c7f-bd8a-c390bdcaea4e",
+        "status": "done",
+        "summary": "Evaluated BMW Group's Praktikant Transportlogistik, Transport- und Netzwerkplanung Europa (w/m/x) internship (High Confidence legitimacy, 2.0/5 — Skip) and logged it as #1 in the tracker. Tailored CV/PDF and Block H answers were skipped because the score falls below the 3.0 PDF gate and 4.5 answer-draft threshold; seven pending decisions are documented in the report.",
+        "tracker": {
+          "num": "1",
+          "status": "Evaluated"
+        }
       }
     }
   },
