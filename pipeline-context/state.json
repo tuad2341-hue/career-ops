@@ -345,9 +345,20 @@
     "jobteaser:0b7fab9a-1561-439a-b157-11d7849ca3a6": {
       "checked": "2026-12-18 20:47",
       "pipeline": {
+        "cost_usd": null,
         "date": "2026-12-21 12:17",
+        "engine": "agy",
+        "error": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 99h41m28s.",
+        "files": [],
         "log": "/data/logs/20261221-121735-01-stmicroelectronics-developpeur-python-ap.jsonl",
-        "status": "interrupted"
+        "minutes": 0.3,
+        "pending": [],
+        "report": null,
+        "score": null,
+        "session_id": "128d90c1-5991-4331-a389-9b367d6f28e9",
+        "status": "failed",
+        "summary": "",
+        "tracker": null
       },
       "triage": {
         "company": "STMicroelectronics",
