@@ -344,6 +344,11 @@
     },
     "jobteaser:0b7fab9a-1561-439a-b157-11d7849ca3a6": {
       "checked": "2026-12-18 20:47",
+      "pipeline": {
+        "date": "2026-12-21 12:17",
+        "log": "/data/logs/20261221-121735-01-stmicroelectronics-developpeur-python-ap.jsonl",
+        "status": "interrupted"
+      },
       "triage": {
         "company": "STMicroelectronics",
         "dimensions": {
